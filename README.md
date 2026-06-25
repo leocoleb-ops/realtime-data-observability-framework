@@ -44,5 +44,30 @@ To spin up this data platform, register the assets, and evaluate the active inci
 
 ### Phase 1: Initialize the Live Ingestion Socket
 Open **Terminal 1** to start the mock network broadcast engine:
+
 ```bash
 python3 /root/socket_feeder.py
+
+```
+### Phase 2: Compute Statistical Boundaries & Register Model
+Open Terminal 2 to calculate baseline threat metrics, build standard deviation boundaries, and commit artifacts to your MLOps tracking registry:
+
+```bash
+python3 /root/train.py
+python3 /root/mlflow.py
+
+```
+### Phase 3: Weave the Visual Lineage Canvas
+Open Terminal 3 to link your active structural processing entities together on the data catalog canvas:
+
+```bash
+python3 /root/govern.py
+
+```
+Phase 4: Evaluate Data Quality Anomaly Alerts
+
+In Terminal 3, execute the native SDK observability injector tool to test real-time asset failure and recovery lifecycles:
+
+```bash
+python3 /root/test_quality.py
+
